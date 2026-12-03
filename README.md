@@ -25,44 +25,53 @@ The inserted elements update with changes to the original design
 Select the objects to modify then specify the distance or angle. Use set pivot to reposition the manipulator
 
 ## PROCEDURE:
-### STEP 1: 
- Identifying the given model.
+PROCEDURE
+1.	Open Autodesk Fusion 360 and create a new design.
+2.	Set the document units to millimetres (mm).
+3.	Select Create Sketch and choose the XY plane.
+4.	Draw the base plate using the Line and Circle tools according to the given design.
+5.	Finish the sketch and use the Extrude command to provide thickness to the base plate.
+6.	Create circular profiles for the two gears and use the Extrude command to form the gear bodies.
 
-### STEP 2: Importing the components.
-Firstly, we import all the necessary parts into the assembly project. Here, we use Finger, gear linkage, Secondary Linkage, Base. For, Importing the components into the project, we use the insert derive option in the Insert>Insert Derive.
+ <img width="940" height="488" alt="image" src="https://github.com/user-attachments/assets/acea1451-0c1d-48f0-8141-60822808c6e2" />
 
-### STEP 3: 
-We place the base model onto the X-Y plane.
+7.	Draw the required circular holes on the base plate for mounting the gears and connecting links.
+<img width="444" height="275" alt="image" src="https://github.com/user-attachments/assets/79a0d5a6-9663-43e1-9830-ae5089dbcae8" />
 
-### STEP 4: Aligning the components
-Then we align the imported, Gear linkage model, in its respective slot of the base.
-For aligning the component onto the base, we use the align option, available in Modify>Align.
-For aligning the component onto the base, we first select the “from” coordinates then we select the “To” coordinates in the given base model. At first, the model might not align properly, so, we use the flip option to bring the component to the desired position.
+ 
+8.	Select the required faces and profiles of the base plate and gear components.
+9.	Use the Extrude Cut option wherever necessary to create the required holes and slots.
+10.	Draw the connecting links using the Line and Rectangle tools between the required pivot points.
+11.	Use the Extrude command to provide thickness to the connecting links.
+<img width="538" height="315" alt="image" src="https://github.com/user-attachments/assets/076913c5-7bf2-4d3a-a6cf-a29219deef36" />
 
-### STEP 5: 
-We follow the same steps for aligning the components onto their respective      slots on the base component.
+ 
+12.	Create the remaining connecting arms using the same sketching and extrusion procedure.
+13.	Add circular holes at the ends of the connecting links for joining them with bolts or pins.
+14.	Arrange the connecting links between the gears and the supporting arms.
+<img width="634" height="414" alt="image" src="https://github.com/user-attachments/assets/6b08d3d7-1813-4952-80ac-fffccc809362" />
 
-### Note: 
-If the components do not fit properly into the slots, it can be moved into the slot using the Move option.
+ 
+15.	Assemble the gears and connecting links in their respective positions using the Assemble tools.
+16.	Add the required joints to connect the different components.
+17.	Check the alignment of the gears and connecting links.
+18.	Apply the required appearance or material to the completed model.
+19.	Save the final 3D model using Ctrl + S.
+20.	Give drawing for the sketch
+<img width="940" height="423" alt="image" src="https://github.com/user-attachments/assets/0047eb49-4488-4bec-a71f-c527aab6ae23" />
 
-## INPUT: 
+ 
+ OUTPUT
 
-#### LINKAGE
-![image](https://user-images.githubusercontent.com/113594316/199413513-8fa5b9db-0546-49d0-ad4c-230b22984d3c.png)
+<img width="940" height="615" alt="image" src="https://github.com/user-attachments/assets/6a00ebdb-b76b-4804-9bdf-17aa0d6224a7" />
 
-#### BASE PLATE  
-![image](https://user-images.githubusercontent.com/113594316/199413545-3b2fd515-6e27-4d28-9da3-c9ce20cb2a42.png)
+ 
+ 
 
-#### GEAR LINKAGE
-![image](https://user-images.githubusercontent.com/113594316/199413566-05708531-fc78-44c9-ab98-4f8a9066d318.png)
+RESULT
+Thus the given isometric sketch of the bracket is modelled and drafted using the Fusion 360 tool.
 
-#### FINGER
-![image](https://user-images.githubusercontent.com/113594316/199413594-5de9578e-5800-4e69-8c76-6a5749e31805.png)
 
-#### ASSEMBLED VIEW
-![image](https://user-images.githubusercontent.com/113594316/199413636-df0a61ce-964f-490d-9a16-e5986ebbf403.png)
 
-## OUTPUT:
-
-## RESULT:
+##Result
 Thus, a design of various parts of a mechanical component and assemble it using a bottom-up approach in orthographic view has been done
